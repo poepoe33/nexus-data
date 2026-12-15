@@ -1,5 +1,7 @@
 # 澳門停車場實時數據採集（DSAT）
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=macau-car-parks)
+
 用 GitHub Actions 每 30 分鐘自動採集澳門交通事務局（DSAT）**全部公共停車場的實時剩餘車位**，
 存成 CSV / JSON 並自動 commit 回 repo。
 
