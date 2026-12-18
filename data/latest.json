@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18 14:06:21",
+  "scraped_at": "2026-12-18 14:36:54",
   "source": "https://www.dsat.gov.mo/dsat/carpark_realtime.aspx",
   "collected_by": "github-dispatch-apps-script",
   "timezone": "Asia/Macau (UTC+8)",
@@ -12,18 +12,18 @@
       "ev_motor": null,
       "disabled": null,
       "heavy_lt_7m": null,
-      "heavy_lt_8m": 151,
+      "heavy_lt_8m": 152,
       "heavy_gt_7m": null,
       "heavy_gt_8m": 79,
       "carpark_id": "7085",
       "name": "蓮花路 (重型)",
-      "updated_at": "2026-12-18 14:05:33",
+      "updated_at": "2026-12-18 14:35:48",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 5,
+      "car": 3,
       "motor": null,
       "ev_car": null,
       "ev_motor": null,
@@ -34,16 +34,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "6045",
       "name": "塔石廣場地下上落客區(重型客車)",
-      "updated_at": "2026-12-18 14:05:42",
+      "updated_at": "2026-12-18 14:36:13",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 0,
-      "motor": 13,
+      "motor": 16,
       "ev_car": 3,
-      "ev_motor": 9,
+      "ev_motor": 8,
       "disabled": 2,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -51,14 +51,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6033",
       "name": "下環街市",
-      "updated_at": "2026-12-18 14:05:27",
+      "updated_at": "2026-12-18 14:36:10",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
-      "motor": 129,
+      "motor": 119,
       "ev_car": null,
       "ev_motor": null,
       "disabled": null,
@@ -68,31 +68,31 @@
       "heavy_gt_8m": null,
       "carpark_id": "7095",
       "name": "山茶街公共停車場",
-      "updated_at": "2026-12-18 14:05:29",
+      "updated_at": "2026-12-18 14:35:45",
       "fee_type": "24小時",
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 7,
-      "motor": 6,
-      "ev_car": 3,
-      "ev_motor": 6,
+      "car": 5,
+      "motor": 20,
+      "ev_car": 4,
+      "ev_motor": 8,
       "disabled": 1,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "6022",
-      "name": "永寧街",
-      "updated_at": "2026-12-18 14:05:14",
+      "name": "永寧街停車場",
+      "updated_at": "2026-12-18 14:36:21",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 19,
-      "motor": 89,
+      "car": 1,
+      "motor": 77,
       "ev_car": 7,
       "ev_motor": 2,
       "disabled": 2,
@@ -102,13 +102,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6026",
       "name": "交通事務局大樓公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 742,
+      "car": 756,
       "motor": null,
       "ev_car": 26,
       "ev_motor": null,
@@ -119,13 +119,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6018",
       "name": "氹仔中央公園公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": "日夜間分段",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 158,
+      "car": 156,
       "motor": null,
       "ev_car": 25,
       "ev_motor": null,
@@ -136,13 +136,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6041",
       "name": "日昇樓",
-      "updated_at": "2026-12-18 14:05:25",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": "日夜間分段",
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 19,
+      "car": 17,
       "motor": null,
       "ev_car": 5,
       "ev_motor": null,
@@ -153,10 +153,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7051",
       "name": "日暉大廈",
-      "updated_at": "2026-12-18 14:05:25",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": "日夜間分段",
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 2,
@@ -170,14 +170,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7067",
       "name": "台暉樓",
-      "updated_at": "2026-12-18 14:05:32",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 299,
-      "motor": 84,
+      "car": 282,
+      "motor": 83,
       "ev_car": 75,
       "ev_motor": 15,
       "disabled": 16,
@@ -187,14 +187,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7044",
       "name": "氹仔客運碼頭公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 83,
-      "motor": 427,
+      "car": 76,
+      "motor": 426,
       "ev_car": 8,
       "ev_motor": 42,
       "disabled": 4,
@@ -204,14 +204,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6028",
       "name": "何賢公園",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 0,
-      "motor": 6,
+      "motor": 7,
       "ev_car": 3,
       "ev_motor": null,
       "disabled": 1,
@@ -221,14 +221,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7090",
       "name": "巴波沙大馬路公共停車場",
-      "updated_at": "2026-12-18 14:05:27",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 18,
-      "motor": 21,
+      "car": 16,
+      "motor": 24,
       "ev_car": 2,
       "ev_motor": null,
       "disabled": 1,
@@ -238,14 +238,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7097",
       "name": "田畔街公共停車場",
-      "updated_at": "2026-12-18 14:03:41",
+      "updated_at": "2026-12-18 14:35:03",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
-      "motor": 78,
+      "motor": 80,
       "ev_car": null,
       "ev_motor": null,
       "disabled": null,
@@ -255,14 +255,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7103",
       "name": "沙梨頭海邊大馬路公共停車場",
-      "updated_at": "2026-12-18 14:05:45",
+      "updated_at": "2026-12-18 14:36:15",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
-      "motor": 26,
+      "motor": 27,
       "ev_car": null,
       "ev_motor": null,
       "disabled": null,
@@ -272,14 +272,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7105",
       "name": "沙梨頭南街公共停車場",
-      "updated_at": "2026-12-18 14:05:45",
+      "updated_at": "2026-12-18 14:36:15",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 23,
-      "motor": 11,
+      "car": 32,
+      "motor": 13,
       "ev_car": 4,
       "ev_motor": null,
       "disabled": 2,
@@ -289,16 +289,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "7093",
       "name": "沙維斯街公共停車場",
-      "updated_at": "2026-12-18 14:05:52",
+      "updated_at": "2026-12-18 14:36:22",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 43,
-      "motor": 61,
-      "ev_car": 9,
-      "ev_motor": 2,
+      "car": 49,
+      "motor": 57,
+      "ev_car": 11,
+      "ev_motor": 1,
       "disabled": 1,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -306,13 +306,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7055",
       "name": "沙梨頭街市市政綜合大樓",
-      "updated_at": "2026-12-18 14:05:32",
+      "updated_at": "2026-12-18 14:36:02",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 102,
+      "car": 101,
       "motor": null,
       "ev_car": 18,
       "ev_motor": null,
@@ -323,14 +323,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7072",
       "name": "快富樓公共停車場A入口",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 20,
-      "motor": 125,
+      "car": 19,
+      "motor": 126,
       "ev_car": null,
       "ev_motor": 9,
       "disabled": null,
@@ -340,14 +340,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7073",
       "name": "快富樓公共停車場B入口",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 182,
-      "motor": 187,
+      "motor": 189,
       "ev_car": 7,
       "ev_motor": 13,
       "disabled": 3,
@@ -357,10 +357,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "6030",
       "name": "居雅大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -374,15 +374,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "6005",
       "name": "宋玉生廣場停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": "夜間",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 249,
-      "motor": 108,
-      "ev_car": 20,
+      "car": 256,
+      "motor": 110,
+      "ev_car": 18,
       "ev_motor": 11,
       "disabled": 4,
       "heavy_lt_7m": null,
@@ -391,10 +391,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7082",
       "name": "長者公寓",
-      "updated_at": "2026-12-18 14:05:39",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -408,13 +408,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6009",
       "name": "亞馬喇前地停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": "夜間",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 131,
+      "car": 130,
       "motor": 33,
       "ev_car": 5,
       "ev_motor": 3,
@@ -425,14 +425,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6038",
       "name": "快達樓",
-      "updated_at": "2026-12-18 14:05:16",
+      "updated_at": "2026-12-18 14:36:03",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 16,
-      "motor": 23,
+      "car": 23,
+      "motor": 21,
       "ev_car": 4,
       "ev_motor": 13,
       "disabled": 1,
@@ -442,10 +442,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7063",
       "name": "李加祿街",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 125,
@@ -458,16 +458,16 @@
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "7050",
-      "name": "和諧廣場公共停車場",
-      "updated_at": "2026-12-18 14:05:57",
+      "name": "和諧廣場",
+      "updated_at": "2026-12-18 14:35:46",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 20,
-      "motor": 39,
-      "ev_car": 6,
+      "car": 32,
+      "motor": 41,
+      "ev_car": 7,
       "ev_motor": 15,
       "disabled": 2,
       "heavy_lt_7m": null,
@@ -476,30 +476,30 @@
       "heavy_gt_8m": null,
       "carpark_id": "7057",
       "name": "快盈大廈",
-      "updated_at": "2026-12-18 14:05:38",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 60,
+      "car": 62,
       "motor": null,
       "ev_car": 12,
       "ev_motor": null,
       "disabled": null,
-      "heavy_lt_7m": 139,
+      "heavy_lt_7m": 137,
       "heavy_lt_8m": null,
       "heavy_gt_7m": 57,
       "heavy_gt_8m": null,
       "carpark_id": "7065",
       "name": "污水處理站",
-      "updated_at": "2026-12-18 14:05:31",
+      "updated_at": "2026-12-18 14:36:06",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 91,
+      "car": 93,
       "motor": null,
       "ev_car": null,
       "ev_motor": null,
@@ -510,13 +510,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7076",
       "name": "氹仔柯維納馬路停車場",
-      "updated_at": "2026-12-18 14:05:33",
+      "updated_at": "2026-12-18 14:35:47",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 38,
+      "car": 40,
       "motor": 41,
       "ev_car": null,
       "ev_motor": null,
@@ -524,35 +524,35 @@
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
       "heavy_gt_7m": null,
-      "heavy_gt_8m": 4,
+      "heavy_gt_8m": 5,
       "carpark_id": "7077",
       "name": "柯維納馬路戶外",
-      "updated_at": "2026-12-18 14:05:18",
+      "updated_at": "2026-12-18 14:36:02",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 97,
+      "car": 107,
       "motor": 468,
-      "ev_car": 13,
-      "ev_motor": 3,
+      "ev_car": 14,
+      "ev_motor": 4,
       "disabled": 4,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "6034",
-      "name": "馬六甲街停車場",
-      "updated_at": "2026-12-18 14:05:53",
+      "name": "馬六甲街",
+      "updated_at": "2026-12-18 14:36:11",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 39,
-      "motor": 69,
-      "ev_car": 5,
+      "car": 44,
+      "motor": 68,
+      "ev_car": 6,
       "ev_motor": 13,
       "disabled": 2,
       "heavy_lt_7m": null,
@@ -561,14 +561,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6020",
       "name": "河邊新街",
-      "updated_at": "2026-12-18 14:05:40",
+      "updated_at": "2026-12-18 14:36:09",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 207,
-      "motor": 441,
+      "car": 210,
+      "motor": 438,
       "ev_car": 24,
       "ev_motor": 13,
       "disabled": 4,
@@ -578,16 +578,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "6019",
       "name": "青翠樓",
-      "updated_at": "2026-12-18 14:05:34",
+      "updated_at": "2026-12-18 14:35:52",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 2,
-      "motor": 1,
-      "ev_car": 3,
-      "ev_motor": 3,
+      "car": 1,
+      "motor": 3,
+      "ev_car": 2,
+      "ev_motor": 1,
       "disabled": 2,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -595,13 +595,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7081",
       "name": "專科大樓",
-      "updated_at": "2026-12-18 14:05:25",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 31,
+      "car": 36,
       "motor": 46,
       "ev_car": 8,
       "ev_motor": null,
@@ -612,10 +612,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7089",
       "name": "路環打纜街公共停車場",
-      "updated_at": "2026-12-18 14:05:26",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -629,14 +629,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7098",
       "name": "南灣大馬路公共停車場",
-      "updated_at": "2026-12-18 14:05:34",
+      "updated_at": "2026-12-18 14:36:04",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 75,
-      "motor": 6,
+      "car": 50,
+      "motor": 3,
       "ev_car": 4,
       "ev_motor": 4,
       "disabled": 2,
@@ -645,17 +645,17 @@
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "6001",
-      "name": "南灣(栢湖)停車場",
-      "updated_at": "2026-12-18 14:05:50",
+      "name": "南灣(栢湖)",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 12,
-      "motor": 24,
+      "car": 0,
+      "motor": 10,
       "ev_car": 8,
-      "ev_motor": 21,
+      "ev_motor": 27,
       "disabled": 3,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -663,14 +663,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6035",
       "name": "青葱大廈",
-      "updated_at": "2026-12-18 14:05:33",
+      "updated_at": "2026-12-18 14:35:45",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 7,
-      "motor": 5,
+      "motor": 7,
       "ev_car": 4,
       "ev_motor": 2,
       "disabled": 1,
@@ -680,14 +680,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6039",
       "name": "青泉樓",
-      "updated_at": "2026-12-18 14:05:16",
+      "updated_at": "2026-12-18 14:35:52",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 85,
-      "motor": 117,
+      "motor": 125,
       "ev_car": 11,
       "ev_motor": 41,
       "disabled": 3,
@@ -696,15 +696,15 @@
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "6040",
-      "name": "青怡大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:59",
+      "name": "青怡大廈",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 0,
-      "motor": 66,
+      "motor": 64,
       "ev_car": 9,
       "ev_motor": 26,
       "disabled": 5,
@@ -714,16 +714,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "7064",
       "name": "青茂口岸停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 38,
-      "motor": 48,
+      "car": 39,
+      "motor": 49,
       "ev_car": 8,
-      "ev_motor": 10,
+      "ev_motor": 6,
       "disabled": 1,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -731,15 +731,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "7058",
       "name": "青濤大廈",
-      "updated_at": "2026-12-18 14:05:32",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 634,
-      "motor": 673,
-      "ev_car": 23,
+      "car": 632,
+      "motor": 663,
+      "ev_car": 22,
       "ev_motor": 30,
       "disabled": 15,
       "heavy_lt_7m": null,
@@ -748,10 +748,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7059",
       "name": "青洲坊大廈",
-      "updated_at": "2026-12-18 14:05:43",
+      "updated_at": "2026-12-18 14:36:13",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 360,
@@ -765,14 +765,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7100",
       "name": "東民大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:30",
+      "updated_at": "2026-12-18 14:36:00",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 450,
-      "motor": 457,
+      "car": 449,
+      "motor": 458,
       "ev_car": null,
       "ev_motor": null,
       "disabled": 6,
@@ -782,10 +782,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7101",
       "name": "東業大廈公共停車場",
-      "updated_at": "2026-12-18 13:56:28",
+      "updated_at": "2026-12-18 14:19:08",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 493,
@@ -799,13 +799,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7102",
       "name": "東強大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 41,
+      "car": 40,
       "motor": 19,
       "ev_car": null,
       "ev_motor": null,
@@ -816,14 +816,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7091",
       "name": "東亞運大馬路公共停車場",
-      "updated_at": "2026-12-18 14:05:30",
+      "updated_at": "2026-12-18 14:36:00",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 107,
-      "motor": 72,
+      "car": 105,
+      "motor": 77,
       "ev_car": 31,
       "ev_motor": 31,
       "disabled": 5,
@@ -833,14 +833,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7083",
       "name": "東創大廈",
-      "updated_at": "2026-12-18 14:05:35",
+      "updated_at": "2026-12-18 14:36:03",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 288,
-      "motor": 228,
+      "car": 286,
+      "motor": 231,
       "ev_car": 24,
       "ev_motor": 30,
       "disabled": 4,
@@ -850,14 +850,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7084",
       "name": "東啟大廈",
-      "updated_at": "2026-12-18 14:05:15",
+      "updated_at": "2026-12-18 14:36:00",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 406,
-      "motor": 404,
+      "motor": 410,
       "ev_car": 49,
       "ev_motor": 57,
       "disabled": 5,
@@ -866,15 +866,15 @@
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "7087",
-      "name": "東城大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:52",
+      "name": "東城大廈",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 47,
-      "motor": 45,
+      "car": 59,
+      "motor": 43,
       "ev_car": 8,
       "ev_motor": null,
       "disabled": 2,
@@ -884,10 +884,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7088",
       "name": "航海學校公共停車場",
-      "updated_at": "2026-12-18 14:05:30",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -901,15 +901,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "7092",
       "name": "新城B區公共停車場",
-      "updated_at": "2026-12-18 14:05:51",
+      "updated_at": "2026-12-18 14:36:21",
       "fee_type": "24小時",
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 1,
+      "car": 0,
       "motor": 39,
-      "ev_car": 4,
+      "ev_car": 3,
       "ev_motor": null,
       "disabled": 1,
       "heavy_lt_7m": null,
@@ -918,14 +918,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7096",
       "name": "高美士街公共停車場",
-      "updated_at": "2026-12-18 14:05:01",
+      "updated_at": "2026-12-18 14:36:23",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
-      "motor": 42,
+      "motor": 43,
       "ev_car": null,
       "ev_motor": null,
       "disabled": null,
@@ -935,14 +935,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7099",
       "name": "徐日昇寅公馬路公共停車場",
-      "updated_at": "2026-12-18 14:05:59",
+      "updated_at": "2026-12-18 14:35:59",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 23,
-      "motor": 99,
+      "car": 40,
+      "motor": 104,
       "ev_car": 8,
       "ev_motor": 10,
       "disabled": 3,
@@ -952,13 +952,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6043",
       "name": "松樹尾",
-      "updated_at": "2026-12-18 14:05:36",
+      "updated_at": "2026-12-18 14:35:44",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 178,
+      "car": 175,
       "motor": null,
       "ev_car": 30,
       "ev_motor": null,
@@ -969,10 +969,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7062",
       "name": "栢力停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -986,10 +986,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "6010",
       "name": "科學館",
-      "updated_at": "2026-12-18 14:05:43",
+      "updated_at": "2026-12-18 14:35:58",
       "fee_type": "24小時",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -1003,13 +1003,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6008",
       "name": "栢佳",
-      "updated_at": "2026-12-18 14:05:26",
+      "updated_at": "2026-12-18 14:35:43",
       "fee_type": "夜間",
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 123,
+      "car": 111,
       "motor": null,
       "ev_car": 5,
       "ev_motor": null,
@@ -1020,14 +1020,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7078",
       "name": "協和醫院 - 東入口",
-      "updated_at": "2026-12-18 14:05:43",
+      "updated_at": "2026-12-18 14:36:13",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 123,
-      "motor": 366,
+      "motor": 364,
       "ev_car": 6,
       "ev_motor": 10,
       "disabled": 6,
@@ -1037,13 +1037,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7079",
       "name": "協和醫院 - 北入口",
-      "updated_at": "2026-12-18 14:05:43",
+      "updated_at": "2026-12-18 14:36:01",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 156,
+      "car": 160,
       "motor": 10,
       "ev_car": null,
       "ev_motor": null,
@@ -1054,13 +1054,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7074",
       "name": "旅遊塔",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 16,
+      "car": 19,
       "motor": null,
       "ev_car": 3,
       "ev_motor": null,
@@ -1071,10 +1071,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "6042",
       "name": "栢景",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -1088,13 +1088,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6011",
       "name": "栢樂停車場",
-      "updated_at": "2026-12-18 14:05:36",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": "夜間",
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 93,
+      "car": 99,
       "motor": null,
       "ev_car": 11,
       "ev_motor": null,
@@ -1105,13 +1105,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6012",
       "name": "栢蕙",
-      "updated_at": "2026-12-18 14:05:35",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 33,
+      "car": 37,
       "motor": null,
       "ev_car": 1,
       "ev_motor": null,
@@ -1122,15 +1122,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "6002",
       "name": "栢寧",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:35:56",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 47,
+      "car": 54,
       "motor": null,
-      "ev_car": 10,
+      "ev_car": 9,
       "ev_motor": null,
       "disabled": 2,
       "heavy_lt_7m": null,
@@ -1139,10 +1139,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "6003",
       "name": "栢濤",
-      "updated_at": "2026-12-18 14:05:29",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 59,
@@ -1156,15 +1156,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "6024",
       "name": "栢港",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 92,
+      "car": 83,
       "motor": null,
-      "ev_car": 9,
+      "ev_car": 10,
       "ev_motor": null,
       "disabled": 2,
       "heavy_lt_7m": null,
@@ -1173,14 +1173,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6023",
       "name": "栢麗",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 22,
-      "motor": 10,
+      "car": 12,
+      "motor": 7,
       "ev_car": 10,
       "ev_motor": 0,
       "disabled": 3,
@@ -1190,14 +1190,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6027",
       "name": "栢威",
-      "updated_at": "2026-12-18 14:05:29",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 33,
-      "motor": 39,
+      "car": 38,
+      "motor": 38,
       "ev_car": 8,
       "ev_motor": 11,
       "disabled": null,
@@ -1207,16 +1207,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "6037",
       "name": "黑橋街公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 0,
-      "motor": 39,
+      "motor": 34,
       "ev_car": 2,
-      "ev_motor": 17,
+      "ev_motor": 18,
       "disabled": 3,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -1224,13 +1224,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6006",
       "name": "華士古達嘉馬花園",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:11",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 85,
+      "car": 102,
       "motor": null,
       "ev_car": 8,
       "ev_motor": null,
@@ -1241,13 +1241,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6014",
       "name": "祐漢公園",
-      "updated_at": "2026-12-18 14:05:43",
+      "updated_at": "2026-12-18 14:36:10",
       "fee_type": "日夜間分段",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 2737,
+      "car": 2729,
       "motor": null,
       "ev_car": 45,
       "ev_motor": null,
@@ -1258,14 +1258,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7052",
       "name": "港珠澳大橋邊檢大樓東公共停車場",
-      "updated_at": "2026-12-18 14:05:41",
+      "updated_at": "2026-12-18 14:36:05",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 2737,
-      "motor": 1939,
+      "car": 2732,
+      "motor": 1931,
       "ev_car": 8,
       "ev_motor": 14,
       "disabled": 34,
@@ -1275,10 +1275,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7053",
       "name": "港珠澳大橋邊檢大樓西公共停車場",
-      "updated_at": "2026-12-18 14:05:44",
+      "updated_at": "2026-12-18 14:36:09",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -1292,16 +1292,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "7075",
       "name": "媽閣交通樞紐停車場",
-      "updated_at": "2026-12-18 14:05:41",
+      "updated_at": "2026-12-18 14:36:12",
       "fee_type": "24小時",
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 87,
-      "motor": 132,
-      "ev_car": 7,
-      "ev_motor": 30,
+      "car": 92,
+      "motor": 137,
+      "ev_car": 9,
+      "ev_motor": 29,
       "disabled": 4,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -1309,10 +1309,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7061",
       "name": "海灣南街",
-      "updated_at": "2026-12-18 14:05:43",
+      "updated_at": "2026-12-18 14:36:09",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -1326,13 +1326,13 @@
       "heavy_gt_8m": 25,
       "carpark_id": "7094",
       "name": "媽閣交通樞紐重型客車停車場",
-      "updated_at": "2026-12-18 14:05:50",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 1,
+      "car": 0,
       "motor": null,
       "ev_car": null,
       "ev_motor": null,
@@ -1343,10 +1343,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7071",
       "name": "華士古達嘉馬花園- 東區",
-      "updated_at": "2026-12-18 14:05:38",
+      "updated_at": "2026-12-18 14:36:13",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": null,
@@ -1360,14 +1360,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7086",
       "name": "望信樓",
-      "updated_at": "2026-12-18 14:05:42",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": "夜間",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 336,
-      "motor": 216,
+      "car": 337,
+      "motor": 218,
       "ev_car": 21,
       "ev_motor": 6,
       "disabled": 6,
@@ -1376,15 +1376,15 @@
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "7066",
-      "name": "望德樓",
-      "updated_at": "2026-12-18 14:05:42",
+      "name": "望德樓公共停車場",
+      "updated_at": "2026-12-18 14:36:22",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 118,
-      "motor": 152,
+      "car": 120,
+      "motor": 157,
       "ev_car": 10,
       "ev_motor": 6,
       "disabled": 4,
@@ -1394,32 +1394,32 @@
       "heavy_gt_8m": null,
       "carpark_id": "7068",
       "name": "望廈體育中心公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 28,
-      "motor": 67,
+      "car": 36,
+      "motor": 71,
       "ev_car": 3,
-      "ev_motor": 13,
+      "ev_motor": 14,
       "disabled": 4,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
       "heavy_gt_7m": null,
       "heavy_gt_8m": null,
       "carpark_id": "6007",
-      "name": "望善樓公共停車場",
-      "updated_at": "2026-12-18 14:05:53",
+      "name": "望善樓",
+      "updated_at": "2026-12-18 14:36:11",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 31,
-      "motor": 92,
-      "ev_car": 7,
+      "car": 26,
+      "motor": 95,
+      "ev_car": 8,
       "ev_motor": 3,
       "disabled": 2,
       "heavy_lt_7m": null,
@@ -1428,16 +1428,16 @@
       "heavy_gt_8m": null,
       "carpark_id": "6025",
       "name": "望賢樓公共停車場",
-      "updated_at": "2026-12-18 14:05:56",
+      "updated_at": "2026-12-18 14:36:19",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 408,
-      "motor": 828,
+      "car": 403,
+      "motor": 839,
       "ev_car": 18,
-      "ev_motor": 11,
+      "ev_motor": 12,
       "disabled": 8,
       "heavy_lt_7m": null,
       "heavy_lt_8m": null,
@@ -1445,13 +1445,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "6029",
       "name": "湖畔大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 203,
+      "car": 219,
       "motor": 519,
       "ev_car": 36,
       "ev_motor": 12,
@@ -1462,14 +1462,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6032",
       "name": "業興大廈公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
       "car": 301,
-      "motor": 157,
+      "motor": 156,
       "ev_car": 39,
       "ev_motor": 10,
       "disabled": 6,
@@ -1479,15 +1479,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "7056",
       "name": "蝴蝶谷",
-      "updated_at": "2026-12-18 14:05:41",
+      "updated_at": "2026-12-18 14:36:11",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 59,
-      "motor": 46,
-      "ev_car": 10,
+      "car": 41,
+      "motor": 29,
+      "ev_car": 9,
       "ev_motor": 5,
       "disabled": 0,
       "heavy_lt_7m": null,
@@ -1496,13 +1496,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7054",
       "name": "澳門新批發市場",
-      "updated_at": "2026-12-18 14:05:39",
+      "updated_at": "2026-12-18 14:36:08",
       "fee_type": null,
       "special_flag": "yellow",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 222,
+      "car": 215,
       "motor": 337,
       "ev_car": 39,
       "ev_motor": 8,
@@ -1513,15 +1513,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "6015",
       "name": "蓮花路公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 3,
-      "motor": 5,
-      "ev_car": 6,
+      "car": 0,
+      "motor": 2,
+      "ev_car": 5,
       "ev_motor": 4,
       "disabled": 2,
       "heavy_lt_7m": null,
@@ -1530,14 +1530,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "7070",
       "name": "澳門文化中心",
-      "updated_at": "2026-12-18 14:05:41",
+      "updated_at": "2026-12-18 14:36:14",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 35,
-      "motor": 40,
+      "car": 39,
+      "motor": 39,
       "ev_car": 4,
       "ev_motor": null,
       "disabled": 2,
@@ -1547,13 +1547,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7104",
       "name": "韶關街公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 56,
+      "car": 53,
       "motor": null,
       "ev_car": 17,
       "ev_motor": null,
@@ -1564,15 +1564,15 @@
       "heavy_gt_8m": null,
       "carpark_id": "6004",
       "name": "藝園",
-      "updated_at": "2026-12-18 14:05:17",
+      "updated_at": "2026-12-18 14:36:13",
       "fee_type": "夜間",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 177,
-      "motor": 245,
-      "ev_car": 35,
+      "car": 194,
+      "motor": 243,
+      "ev_car": 36,
       "ev_motor": 6,
       "disabled": 5,
       "heavy_lt_7m": null,
@@ -1581,14 +1581,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6031",
       "name": "樂群樓公共停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": null,
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 11,
-      "motor": 8,
+      "car": 3,
+      "motor": 9,
       "ev_car": 4,
       "ev_motor": 5,
       "disabled": 1,
@@ -1598,14 +1598,14 @@
       "heavy_gt_8m": null,
       "carpark_id": "6013",
       "name": "麗都停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 250,
-      "motor": 394,
+      "car": 247,
+      "motor": 396,
       "ev_car": 9,
       "ev_motor": 58,
       "disabled": 10,
@@ -1615,13 +1615,13 @@
       "heavy_gt_8m": null,
       "carpark_id": "7060",
       "name": "關閘綜合體育場館停車場",
-      "updated_at": "2026-12-18 14:05:55",
+      "updated_at": "2026-12-18 14:36:20",
       "fee_type": null,
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     },
     {
-      "car": 45,
+      "car": 41,
       "motor": null,
       "ev_car": 13,
       "ev_motor": null,
@@ -1632,10 +1632,10 @@
       "heavy_gt_8m": null,
       "carpark_id": "7069",
       "name": "聯生圓形地",
-      "updated_at": "2026-12-18 14:05:16",
+      "updated_at": "2026-12-18 14:36:03",
       "fee_type": "夜間",
       "special_flag": "orange",
-      "scraped_at": "2026-12-18 14:06:21"
+      "scraped_at": "2026-12-18 14:36:54"
     }
   ]
 }
